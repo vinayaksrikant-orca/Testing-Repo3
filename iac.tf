@@ -3,6 +3,8 @@ provider "aws" {
   # FAIL: Hardcoded Secrets
   access_key = "AKIAEXAMPLE123456789"
   secret_key = "wJalrXUtnFEMI/K7MDENG/bPxRfiCYEXAMPLEKEY"
+  ALGOLIA_APP_ID = "latency"
+  ALGOLIA_ADMIN_API_KEY = "d1d2d3d4d5d6d7d8d9d0dadbdcdddedf"
 }
 
 # FAIL: S3 Bucket with Public Access (IaC Violation)
