@@ -8,7 +8,7 @@ provider "aws" {
 # FAIL: S3 Bucket with Public Access (IaC Violation)
 resource "aws_s3_bucket" "research_data" {
   bucket = "deep-sea-research-logs"
-}
+} 
 
 resource "aws_s3_bucket_public_access_block" "fail" {
   bucket = aws_s3_bucket.research_data.id
