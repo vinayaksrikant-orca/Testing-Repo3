@@ -1,8 +1,8 @@
 provider "aws" {
   region     = "us-east-1"
   # FAIL: Hardcoded Secrets
-  access_key = "AKIAEXAMPLE123456789"
-  secret_key = "wJalrXUtnFEMI/K7MDENG/bPxRfiCYEXAMPLEKEY"
+  access_key = "AKIAEXAMPLE123456987"
+  secret_key = "wJalrXUtnFEMI/K7MDENG/bPxRfiCYEXAMPLKEYE"
 }
 
 # FAIL: S3 Bucket with Public Access (IaC Violation)
